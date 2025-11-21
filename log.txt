@@ -1,2 +1,4 @@
+5f45112 Task 2.1: Extract switch statement logic into getAmount method
+b273537 Task 1.2: Update log.txt
 2be0aa9 Task 1.1: Fix CheckStyle issues - encapsulate fields, add braces, use constants, fix modifier order
 60beedc Initial commit
