@@ -1,0 +1,2 @@
+2be0aa9 Task 1.1: Fix CheckStyle issues - encapsulate fields, add braces, use constants, fix modifier order
+60beedc Initial commit
