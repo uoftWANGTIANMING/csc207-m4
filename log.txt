@@ -1,3 +1,5 @@
+57c8399 Task 2.3: Remove frmt variable and create usd helper method
+ba3704b Task 2.2: Update log.txt
 98f4706 Task 2.2: Extract Volume Credits calculation into getVolumeCredits method
 80a947a Task 2.1: Update log.txt
 5f45112 Task 2.1: Extract switch statement logic into getAmount method
